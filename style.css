@@ -224,6 +224,39 @@ p {
   font-size: 15px;
 }
 
+/* Screenshots: pixel art, kept sharp */
+.shot {
+  margin: 40px 0 0;
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  image-rendering: pixelated;
+}
+
+.shot figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+}
+
+.phones > div {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.phones img {
+  border-radius: 24px;
+}
+
 footer {
   margin-top: 72px;
   border-top: 1px solid var(--border);
