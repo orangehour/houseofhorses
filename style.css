@@ -153,6 +153,7 @@ p {
 }
 
 .button {
+  display: inline-block;
   flex: none;
   padding: 11px 20px;
   border-radius: 10px;
