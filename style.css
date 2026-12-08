@@ -1,0 +1,269 @@
+:root {
+  color-scheme: light dark;
+  --bg: #ffffff;
+  --band: #ebf6df;
+  --surface: #f7f7f9;
+  --text: #16181d;
+  --muted: #5f6470;
+  --border: #e6e7eb;
+  --accent: #2e7d3a;
+  --accent-fill: #2e7d3a;
+  --on-accent: #ffffff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f1115;
+    --band: #131a12;
+    --surface: #171a21;
+    --text: #eceef3;
+    --muted: #9ba0ad;
+    --border: #262a33;
+    --accent: #8fd49a;
+    --accent-fill: #3d8f4a;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Top bar */
+.bar {
+  border-bottom: 1px solid var(--border);
+}
+
+.bar .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--text);
+  font-weight: 650;
+  font-size: 17px;
+}
+
+.brand:hover {
+  text-decoration: none;
+}
+
+.brand img {
+  width: 32px;
+  height: 32px;
+  border-radius: 22%;
+}
+
+nav {
+  display: flex;
+  gap: 24px;
+  font-size: 15px;
+}
+
+nav a {
+  color: var(--muted);
+}
+
+nav a[aria-current="page"] {
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* Page title */
+.hero {
+  background: linear-gradient(var(--band), var(--bg));
+  padding: 64px 0 40px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 40px;
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.lede {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 18px;
+}
+
+h2 {
+  margin: 48px 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+p {
+  margin: 0;
+}
+
+/* Contact */
+.contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 24px 28px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--surface);
+}
+
+.contact h3 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+.contact p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.button {
+  flex: none;
+  padding: 11px 20px;
+  border-radius: 10px;
+  background: var(--accent-fill);
+  color: var(--on-accent);
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.button:hover {
+  text-decoration: none;
+  filter: brightness(1.08);
+}
+
+/* Questions and policy sections */
+.list {
+  border-top: 1px solid var(--border);
+}
+
+.list > div {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 32px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.list h3 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.list p {
+  color: var(--muted);
+}
+
+/* Privacy at a glance */
+.glance {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.glance div {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+}
+
+.glance h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+.glance svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  color: var(--accent);
+}
+
+.glance p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+footer {
+  margin-top: 72px;
+  border-top: 1px solid var(--border);
+  padding: 28px 0 40px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+footer .wrap {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+footer nav {
+  gap: 20px;
+  font-size: 14px;
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding: 44px 0 28px;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .contact {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .list > div {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .glance {
+    grid-template-columns: 1fr;
+  }
+}
