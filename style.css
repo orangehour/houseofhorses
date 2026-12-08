@@ -167,6 +167,19 @@ p {
   filter: brightness(1.08);
 }
 
+.download {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  margin-top: 24px;
+}
+
+.download span {
+  color: var(--muted);
+  font-size: 14px;
+}
+
 /* Questions and policy sections */
 .list {
   border-top: 1px solid var(--border);
